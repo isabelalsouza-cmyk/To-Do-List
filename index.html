@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban TaskApp</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<h1>To Do</h1>
+
+<div class="kanban">
+
+  <!-- A FAZER -->
+  <div class="coluna todo">
+    <h2>A Fazer</h2>
+
+    <div class="add-area">
+      <input type="text" id="inputTarefa" placeholder="Nova tarefa...">
+      <button onclick="adicionarTarefa()">Adicionar</button>
+    </div>
+
+    <div id="todo" class="lista"></div>
+  </div>
+
+  <!-- EM ANDAMENTO -->
+  <div class="coluna doing">
+    <h2>Em Andamento</h2>
+    <div id="doing" class="lista"></div>
+  </div>
+
+  <!-- CONCLUÍDO -->
+  <div class="coluna done">
+    <h2>Concluído</h2>
+    <div id="done" class="lista"></div>
+  </div>
+
+</div>
+
+<button class="limpar" onclick="limparTudo()"> Limpar Tudo</button>
+
+<script src="script.js"></script>
+</body>
+</html>

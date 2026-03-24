@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffd6e0, #fff1b6);
+  padding: 20px;
+}
+
+/* TÍTULO PRINCIPAL */
+h1 {
+  text-align: center;
+  color: #ff4d8d;;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+
+/* KANBAN */
+.kanban {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* COLUNAS */
+.coluna {
+  background: #ffffff;
+  border-radius: 20px;
+  width: 300px;
+  padding: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* 🔥 TÍTULOS MAIS DESTACADOS */
+.coluna h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+/* CORES DOS TÍTULOS */
+.todo h2 {
+  color: #ff4d8d; /* rosa forte */
+}
+
+.doing h2 {
+  color: #ffb703; /* amarelo */
+}
+
+.done h2 {
+  color: #ff85b3; /* rosa claro */
+}
+
+/* LISTA */
+.lista {
+  min-height: 200px;
+}
+
+/* CARDS */
+.tarefa {
+  background: #fff0f5;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 6px solid #ffb6c1;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: 0.25s;
+  animation: aparecer 0.4s ease;
+}
+
+.tarefa:hover {
+  transform: scale(1.03);
+  background: #ffe4ec;
+}
+
+/* ANIMAÇÃO */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* BOTÕES DAS TAREFAS */
+.tarefa button {
+  margin-left: 5px;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 8px;
+  cursor: pointer;
+  background: #ffe08a;
+  color: #555;
+  transition: 0.2s;
+}
+
+.tarefa button:hover {
+  background: #ffd166;
+  transform: scale(1.1);
+}
+
+/* 🔥 BARRAS DAS COLUNAS  */
+.todo {
+  border-top: 6px solid #ff4d8d;
+}
+
+.doing {
+  border-top: 6px solid #ffd166;
+}
+
+.done {
+  border-top: 6px solid #ff85b3;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #ffd6e0;
+  margin-bottom: 8px;
+  outline: none;
+  background: #fff9fb;
+}
+
+input:focus {
+  border-color: #ff4d8d;
+  box-shadow: 0 0 6px rgba(255,77,141,0.4);
+}
+
+/* BOTÕES */
+button {
+  padding: 8px;
+  border: none;
+  border-radius: 12px;
+  background: #ff85b3;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button:hover {
+  background: #ff4d8d;
+  transform: scale(1.05);
+}
+
+/* LIMPAR */
+.limpar {
+  display: block;
+  margin: 20px auto;
+  background: #ffd166;
+  color: #555;
+  font-weight: bold;
+}
+
+.limpar:hover {
+  background: #ffb703;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .kanban {
+    flex-direction: column;
+    align-items: center;
+  }
+}
